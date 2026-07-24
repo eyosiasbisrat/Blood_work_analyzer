@@ -1,4 +1,4 @@
-# agentic-ai-crash-course
+# Bllod_work_analyzer
 
 A Streamlit-based blood work analysis app that uses Anthropic to extract lab test values from blood reports and generate a health summary plus an Indian diet recommendation.
 
